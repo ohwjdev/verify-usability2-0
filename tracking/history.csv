@@ -1,1 +1,2 @@
 timestamp,task_id,subtask_id,user_id,action,outcome,detail,command,version,input,pr
+2026-12-23T22:10:35.889Z,,,297915765,submit_comment,accepted,comment,campaign.submitComment,1,"{""task_id"":"""",""subtask_id"":"""",""kind"":""comment"",""parent_id"":""""}",1
