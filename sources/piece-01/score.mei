@@ -68,6 +68,14 @@
                <p>Set the score definition (P0004)</p>
             </changeDesc>
          </change>
+         <change n="5" isodate="2026-12-23">
+            <respStmt>
+               <persName auth="GitHub" codedval="297915765">ohwjdev</persName>
+            </respStmt>
+            <changeDesc>
+               <p>Set the repeats and endings (P0003)</p>
+            </changeDesc>
+         </change>
       </revisionDesc>
    </meiHead>
    <music xml:id="music-1">
@@ -138,7 +146,7 @@
                      </staff>
                   </measure>
                   <sb xml:id="sb-1-4" n="1"/>
-                  <measure xml:id="measure-4" n="4" facs="#zone-1-4">
+                  <measure xml:id="measure-4" n="4" right="rptend" facs="#zone-1-4">
                      <staff xml:id="measure-4-staff-1" n="1">
                         <layer xml:id="measure-4-layer-1" n="1">
                            <mRest xml:id="measure-4-mRest-1"/>
@@ -212,7 +220,7 @@
                         </layer>
                      </staff>
                   </measure>
-                  <measure xml:id="measure-10" n="10" facs="#zone-1-10">
+                  <measure xml:id="measure-10" n="10" facs="#zone-1-10" right="end">
                      <staff xml:id="measure-10-staff-1" n="1">
                         <layer xml:id="measure-10-layer-1" n="1">
                            <mRest xml:id="measure-10-mRest-1"/>

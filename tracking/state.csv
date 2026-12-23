@@ -1,6 +1,6 @@
 task_id,subtask_id,status,encoder,encoded_at
 P0001,,completed,297915765,2026-12-23T22:14:17.433Z
 P0002,,completed,297915765,2026-12-23T22:19:38.786Z
-P0003,,encoding_required,,
+P0003,,completed,297915765,2026-12-23T22:21:41.936Z
 P0004,,completed,297915765,2026-12-23T22:20:49.422Z
 T0001,,encoding_required,,
