@@ -1,0 +1,39 @@
+schema_version: 3
+campaign:
+  name: "verify-usability2-0"
+  title: "Duett"
+  description: "Usability test 2, 0 reviews: one page by hand."
+  instigator: "297915765"
+  repo_id: 1509226469
+  language: "en"
+  license: "CC-BY-4.0"
+automation:
+  central_repository: "lets-encode/lets-encode"
+  ref: "develop-reduced-workflow"
+  path: "scripts/coordinator.ts"
+source:
+  kind: "facsimile"
+  images:
+    - "sources/img/01.png"
+  header:
+    title: "Duett"
+    composer: ""
+    publisher: ""
+    date: ""
+  rights_acknowledged: "1"
+pieces:
+  - id: "piece-01"
+    kind: "facsimile"
+    preparation: "measure-detection"
+    path: "sources/piece-01/score.mei"
+    zones:
+      - { surface: 1, ulx: 0, uly: 0, lrx: 1932, lry: 1221 }
+    header:
+      title: "Duett"
+      composer: ""
+validation:
+  required_validations: 0
+  pass_threshold: 0
+locking:
+  stale_after_minutes: 1440
+  max_claims_per_person: 10
